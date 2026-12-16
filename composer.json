@@ -1,0 +1,14 @@
+{
+  "name": "coop/gestion-tracteurs",
+  "description": "Application de gestion des interventions agricoles avec Flight et MariaDB",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "flightphp/core": "^3.15",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "scripts": {
+    "start": "php -S localhost:8000 -t public public/router.php"
+  }
+}
